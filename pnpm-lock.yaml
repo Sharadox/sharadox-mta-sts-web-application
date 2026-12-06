@@ -12,8 +12,8 @@ importers:
         specifier: ^0.1.2
         version: 0.1.2
       '@sharadox/test-web-library':
-        specifier: ^0.9.2
-        version: 0.9.2(vitest@5.1.1(@types/node@26.6.6)(vite@8.3.8(@types/node@26.6.6)))
+        specifier: 0.10.0-development.73
+        version: 0.10.0-development.73(vitest@5.1.1(@types/node@26.6.6)(vite@8.3.8(@types/node@26.6.6)))
       '@sharadox/turborepo-configuration-web-library':
         specifier: ^0.1.4
         version: 0.1.4(turbo@2.11.13)
@@ -175,8 +175,8 @@ packages:
     resolution: {integrity: sha512-SFqfnfMqr2KoK5w/KAwYOS4NQGkOYPLzLhY/O/pVNLpzGPC24C/djE/v/0Agh91HGaLQO591DV1QHvwJw07N3w==}
     engines: {node: '>=26'}
 
-  '@sharadox/test-web-library@0.9.2':
-    resolution: {integrity: sha512-2UwULwDxH2Z7iFst+YW1UQ/5u4esg0DpivvncAxNWW//nb4nwVRWgJNJtPwJFeVURI520QFZnLYgqGHRk8LVaw==}
+  '@sharadox/test-web-library@0.10.0-development.73':
+    resolution: {integrity: sha512-b/cO1ZSLy2V/zAPemtEiW/agvSREawUBSATy+caBz/Z4CFBvNfpFOasPLFX1wRa3aVj9aoElaFuaJsWXvsyaKQ==}
     engines: {node: '>=26'}
     peerDependencies:
       '@playwright/test': '>=1.50'
@@ -627,7 +627,7 @@ snapshots:
 
   '@sharadox/prettier-configuration-web-library@0.1.2': {}
 
-  '@sharadox/test-web-library@0.9.2(vitest@5.1.1(@types/node@26.6.6)(vite@8.3.8(@types/node@26.6.6)))':
+  '@sharadox/test-web-library@0.10.0-development.73(vitest@5.1.1(@types/node@26.6.6)(vite@8.3.8(@types/node@26.6.6)))':
     dependencies:
       '@sharadox/web-library': 0.11.1
     optionalDependencies:

@@ -1,6 +1,6 @@
 # sharadox-mta-sts-web-application
 
-The MTA-STS policy for sharadox.com mail, served at https://mta-sts.sharadox.com/.well-known/mta-sts.txt. It tells other mail servers to deliver to sharadox.com only over verified TLS. Every other path redirects to https://sharadox.com.
+The MTA-STS policy for sharadox.com mail, served at https://mta-sts.sharadox.com/.well-known/mta-sts.txt. It tells other mail servers to deliver to sharadox.com only over verified TLS. Every other path redirects, temporarily, to sharadox.com's site on the same branch: `mta-sts.sharadox.com` to https://sharadox.com, `development.mta-sts.sharadox.com` to https://development.sharadox.com, and `<feature>.development.mta-sts.sharadox.com` to `https://<feature>.development.sharadox.com`.
 
 ## What is here
 
@@ -8,7 +8,7 @@ The MTA-STS policy for sharadox.com mail, served at https://mta-sts.sharadox.com
   - Mode is `enforce`.
   - The `mx` lines must match sharadox.com's MX records, which today point to Proton.
   - `max_age` is one day (86400), so a change reaches mail servers quickly. Keep it there.
-- **Serving:** `vercel.json` serves `public/` as plain text, with no build, and redirects every other path.
+- **Serving:** `vercel.json` serves `public/` as plain text, with no build, and redirects every other path: a host condition with a named capture (`(?<branch>.+)\.mta-sts\.sharadox\.com` → `https://:branch.sharadox.com`) keeps the branch, and the last rule sends production to https://sharadox.com. Both are temporary (307).
 - **Tests:** `source/policy/unit-test.ts` runs test-web-library's `describeMailPolicy` on the policy and the serving rules.
 
 ## Deploying
@@ -24,8 +24,4 @@ The MTA-STS policy for sharadox.com mail, served at https://mta-sts.sharadox.com
 
 ## License
 
-The source is public to read and verify under the Sharadox Verifiable Source License, version 0.1.0:
-
-- `LICENCA.md`: the Portuguese original, which prevails.
-- `LICENSE.md`: the English translation.
-- `NOTICE.md`: the copyright notice.
+The source can be read and verified, but it is **not open source**: Licença Sharadox de Código Verificável (Sharadox Verifiable Source License), versão 0.2.0. See [LICENSE.md](LICENSE.md): the [Portuguese text](source/license/portuguese.md) is the binding one, the [English translation](source/license/english.md) is for convenience. The Sharadox name, brand and design are reserved.

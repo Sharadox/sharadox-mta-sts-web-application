@@ -1,0 +1,10 @@
+# sharadox-mta-sts-web-application
+
+> The MTA-STS policy for sharadox.com mail, served on mta-sts.sharadox.com.
+
+This file describes the repository itself, for language models and agents.
+
+- Repository: https://github.com/Sharadox/sharadox-mta-sts-web-application (Sharadox organization; main branch `index`, work on `<feature>.development` → `development` → `index`)
+- Agents: AGENTS.md (purpose, layout, commands, rules, how its specialist agent works); the workspace guide is https://github.com/Sharadox/sharadox-tool/blob/index/AGENTS.md
+- Commands: pnpm install, pnpm test:unit, pnpm type-check, pnpm verify
+- License: Sharadox Verifiable Source License (Licença Sharadox de Código Verificável) 0.2.0; LICENSE.md links the binding Portuguese text (source/license/portuguese.md) and the English translation (source/license/english.md)
