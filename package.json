@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "The MTA-STS policy for sharadox.com mail, served on mta-sts.sharadox.com.",
   "private": true,
-  "license": "SEE LICENSE IN LICENCA.md",
+  "license": "SEE LICENSE IN LICENSE.md",
   "author": "Sharadox <contact@sharadox.com>",
   "type": "module",
   "engines": {
@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@sharadox/prettier-configuration-web-library": "^0.1.2",
-    "@sharadox/test-web-library": "^0.9.2",
+    "@sharadox/test-web-library": "0.10.0-development.73",
     "@sharadox/turborepo-configuration-web-library": "^0.1.4",
     "@sharadox/type-script-configuration-web-library": "^0.2.3",
     "@types/node": "^26.6.6",
