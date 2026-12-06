@@ -33,7 +33,7 @@ The workspace's `sharadox` program (`node ../sharadox-tool/source/command/entry/
 
 ## Rules
 
-Read the [workspace guide](https://github.com/Sharadox/sharadox-tool/blob/index/AGENTS.md) (`tool/AGENTS.md` in the workspace) first: its rules are never broken. The ones that matter most here:
+Read the [workspace guide](https://github.com/Sharadox/sharadox-tool/blob/index/AGENTS.md) (`../sharadox-tool/AGENTS.md` in the workspace) first: its rules are never broken. The ones that matter most here:
 
 - **Test first:** write the test, see it fail for the right reason, then write the code.
 - **Branch flow:** work on `<feature>.development` (from `origin/development`, after `sharadox fetch sharadox-mta-sts-web-application`), then `sharadox ship`, `checks`, `merge` into `development`. Never push to `index` or `development`; work reaches `index` (production) only when the owner asks.
@@ -43,7 +43,7 @@ Read the [workspace guide](https://github.com/Sharadox/sharadox-tool/blob/index/
 - The policy's `mx` lines must match the domain's MX records; `max_age` stays one day. After changing the policy, update the id in the `_mta-sts.<domain>` TXT record.
 - Every other path redirects temporarily (307) to the domain's site on the same branch: `mta-sts.<domain>` → `https://<domain>`, `development.mta-sts.<domain>` → `https://development.<domain>`, `<feature>.development.mta-sts.<domain>` → `https://<feature>.development.<domain>`. `@sharadox/test-web-library`'s `describeMailPolicy` checks all of it.
 - Production must stay readable without a login (mail servers fetch it); every other branch is behind the Vercel team login.
-- **License:** Sharadox Verifiable Source License (Licença Sharadox de Código Verificável), version 0.2.0. `LICENSE.md` is the only license file at the root; the texts are in `source/license/`. `package.json` says `"license": "SEE LICENSE IN LICENSE.md"`.
+- **License:** Sharadox Verifiable Source License (Licença de Código Verificável Sharadox), version 0.3.0. `LICENSE.md` is the only license file at the root; the texts are in `source/license/`. `package.json` says `"license": "SEE LICENSE IN LICENSE.md"`.
 
 ## Specialist agent
 
